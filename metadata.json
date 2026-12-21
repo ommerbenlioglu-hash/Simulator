@@ -1,0 +1,6 @@
+{
+  "name": "Avlu Yolcusu",
+  "description": "Yön tuşları ve WASD ile 3D insan karakteri kontrol edebileceğin, katmanlı SVG atölyesine sahip güneşli bahçe macerası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
